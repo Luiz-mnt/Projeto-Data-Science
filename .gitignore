@@ -1,0 +1,62 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===========================
+# Virtual Environments
+# ===========================
+.venv/
+venv/
+env/
+ENV/
+
+# ===========================
+# IDE / Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===========================
+# Jupyter Notebooks
+# ===========================
+.ipynb_checkpoints/
+
+# ===========================
+# Data (temporários / originais)
+# ===========================
+*.tmp
+*.bak
+*.log
+
+# ===========================
+# Orange Data Mining
+# ===========================
+*.pkl
+*.pickle
+
+# ===========================
+# Arquivos acadêmicos
+# ===========================
+*.pdf
+*.docx
+*.pptx
